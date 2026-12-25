@@ -34,9 +34,6 @@ notebooks
 # Tests are not part of the runtime image
 tests
 
-# Local-only tooling
-.devcontainer
-
 # Editor / OS noise
 .DS_Store
 Thumbs.db
