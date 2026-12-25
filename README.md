@@ -2,6 +2,8 @@
 
 **Intelligent E-Commerce Delivery Risk Analytics**
 
+**Live Demo:** [https://deliveryiq-hslr.onrender.com](https://deliveryiq-hslr.onrender.com)
+
 DeliveryIQ is a machine learning web application that estimates whether an e-commerce order is likely to arrive late before shipment. By combining historical delivery analytics, predictive modelling, SHAP explanations, batch CSV scoring, and customer segmentation in a single Streamlit interface, it helps operations teams prioritize potentially delayed orders before dispatch.
 
 ## How It Works
