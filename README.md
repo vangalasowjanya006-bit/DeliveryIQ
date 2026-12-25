@@ -65,9 +65,13 @@ These are two different evaluation scopes and are kept separate throughout the a
 
 ## Dashboard Preview
 
-| Overview Dashboard | Risk Predictor |
-|---|---|
-| ![Overview Dashboard](docs/screenshots/02_overview_dashboard.png) | ![Risk Predictor](docs/screenshots/03_risk_predictor.png) |
+**Overview Dashboard**
+
+![Overview Dashboard](docs/screenshots/02_overview_dashboard.png)
+
+**Risk Predictor**
+
+![Risk Predictor](docs/screenshots/03_risk_predictor.png)
 
 ## Technology Stack
 
