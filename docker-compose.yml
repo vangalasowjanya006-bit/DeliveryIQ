@@ -1,0 +1,10 @@
+# Run DeliveryIQ locally with: docker compose up --build
+# Then open http://localhost:8502
+services:
+  dashboard:
+    build: .
+    image: deliveryiq:latest
+    container_name: deliveryiq-dashboard
+    ports:
+      - "8502:8501"
+    restart: unless-stopped

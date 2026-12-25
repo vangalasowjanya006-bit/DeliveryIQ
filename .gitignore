@@ -1,0 +1,39 @@
+# Coverage artifacts
+.coverage
+htmlcov/
+
+# Raw and intermediate data — never commit large CSV files to Git
+data/raw/
+data/interim/
+data/processed/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environments
+.env
+.env.*
+!.env.example
+.venv/
+env/
+
+# MLflow local tracking store
+mlruns/
+mlflow.db
+
+# OS noise
+.DS_Store
+Thumbs.db
